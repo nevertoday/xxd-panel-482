@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 482｜Figure-Ground Colour Field: keeps the photo above and turns subject and motion below into geometric silhouettes on a full-bleed saturated colour field. Hard-edge flat fills, positive-negative carving and fine reverse lines in the ground hue cut a bright vertical shaft to a dark lower band, with a few slanting lines outside. Hues follow the photo in a mid-key vivid tone: dominant ground, dark contrasting forms and band, clean and warm. Central-axis balance pairs a cropped form and vertical caption, a centred title naming an object, action or place, and a reverse band label in book-spine type, any language, simplified when Chinese, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-482 or asks for a figure-ground colour field or East Asian editorial flat illustration from a photo.",
+  "short_description": "色场正负形：把照片主体收成饱和纯色场上的平涂几何剪影，切出浅亮负空间直抵深色底带",
+  "zh-CN": {
+    "name": "色场正负形",
+    "tagline": "把照片主体收成饱和纯色场上的平涂几何剪影，切出浅亮负空间直抵深色底带。",
+    "look": "上半留着原照片，真实的摄影风貌还在。下半铺成饱和纯色场上的极简概念插画：照片里的主体与动势被提炼成几何剪影，用硬边无渐变平涂、正负形切分和底色反透细线勾出内部结构，主体轮廓垂直切出浅亮负空间直抵底部横带，外侧只点缀寥寥微倾单线。色相随照片而变，保持中调、高纯度的鲜亮基调，主色铺底、浓重对比色塑形压底，洁净明朗、克制温暖；重心定在中轴对称线上，浅亮区左右以局部形体与竖排图注呼应平衡，满版出血铺满下半画面，空处不添装饰。顶部居中排着取自照片里具体物件、动作或地点的标题，底部横带居中排反色展签注释，不写感悟；文字不限语种，用到中文时全用简体，字像书脊上的字并随照片情绪变化，呈现现代东亚编辑美学。",
+    "traits": [
+      "饱和纯色场满版出血",
+      "硬边平涂几何剪影",
+      "垂直浅亮负空间",
+      "底色反透细线与微倾线",
+      "深色底带与书脊排字"
+    ],
+    "good": [
+      "轮廓和动势清楚的单个主体：戴帽拿书的人、墙头探出的猫、插枝陶瓶、手举的一片西瓜",
+      "能自然切出竖向空间关系的景物或建筑：窄巷里的背影、晴空下的建筑转角、山坡孤树、单枝郁金香",
+      "主色鲜明、主体和背景分得开的照片，便于拉开纯色底和浓重对比色剪影"
+    ],
+    "poor": [
+      "人或物件挤成一堆、分不出主要轮廓与动势的杂乱照片",
+      "想保留明暗渐变、真实纹理、细密机械或手绘笔触的需求，设计只用硬边无渐变平涂",
+      "想要灰淡白底、四周白边、空白处加装饰，或把标题和注释写成心情感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Figure-Ground Colour Field",
+    "tagline": "Turns the photo into flat silhouettes on a vivid colour field, carving a bright shaft down to a dark band.",
+    "look": "The upper half keeps the photograph in its true photographic look. The lower half becomes a minimalist conceptual illustration on a saturated solid colour field: the subject and motion are distilled into geometric silhouettes drawn with hard-edge flat unmodulated fills, positive-negative figure-ground carving and fine reverse lines in the ground hue to trace internal structure, so the subject's contour vertically carves a bright negative-space shaft straight down to a solid lower band, accented outside by a few subtly slanting fine lines. Hues shift with the photograph while holding a mid-key, high-chroma vivid tone, with the dominant hue laid across the ground and a rich contrasting dark hue for forms and the lower band, clean and bright, restrained and warm; weight anchors on a central vertical axis, balancing a cropped secondary form against a vertical caption across the bright shaft, full-bleed across the lower half with open planes kept free of clutter. A centred title at the top names a concrete object, action or place from the photograph, and a centred reverse-colour exhibition-label caption sits in the lower band with no sentimental reflections; text can be in any language, with Chinese in simplified characters when used, set like lettering on a book spine adapting to the photo's mood in a modern East Asian editorial aesthetic.",
+    "traits": [
+      "Full-bleed saturated colour field",
+      "Hard-edge flat geometric silhouettes",
+      "Vertical bright negative-space shaft",
+      "Fine reverse and slanted lines",
+      "Dark lower band and book-spine type"
+    ],
+    "good": [
+      "A single subject with a clear outline and motion: someone holding a book in a straw hat, a cat peeking over a wall, a clay vase with a branch, a hand holding a watermelon slice",
+      "Scenes or architecture that naturally open a vertical plane: a figure walking down a narrow alley, a building corner against a clear sky, a lone tree on a hill, upright tulips",
+      "Photos with a clear dominant colour and clean separation from the background, so the solid field and contrasting dark silhouette lock in cleanly"
+    ],
+    "poor": [
+      "Crowded or cluttered photos where people or objects tangle together and no clear silhouette or motion stands out",
+      "Requests to keep gradients, shading, real texture, fine mechanical detail or painterly brush marks, since the design uses only hard-edge flat unmodulated fills",
+      "Requests for a pale white or muted grey ground, outer margins, extra decoration in open planes, or sentimental reflections in the title or label"
+    ]
+  },
+  "ja": {
+    "name": "色面の図と地",
+    "tagline": "写真の主体を鮮やかな純色面の平塗りシルエットにまとめ、明るい負空間を底帯まで縦に切り出します。",
+    "look": "上半分は元の写真のまま、実際の写真の見え方を残します。下半分は飽和した純色面の上のミニマルな概念イラストになり、写真の中の主体と動きを幾何学的なシルエットにまとめ、グラデーションのない硬い平塗り、図と地の切り分け、地色を抜いた細い線で内部の構造を描き、主体の輪郭が明るい負空間を縦に切り出して下端の横帯までまっすぐ落とし、外側にはごくわずかに傾いた細い単線を添えるだけに留めます。色相は写真に合わせて変わりながら、中明度で彩度の高い鮮やかな調子を保ち、主色を地に敷いて濃い対比色で形と底帯を締め、澄んで明るく、控えめで温かく仕上げます。重心は中央の縦軸に置き、明るい領域の左右で一部を切り取った形と縦書きのキャプションを釣り合わせ、下半分いっぱいに断ち切りで敷いて空き地に飾りは加えず、上部中央には写真の具体的な物・動作・場所から取った題を、底帯の中央には反転色の展示ラベル風注釈を感想なしで置き、文字の言語は自由、中国語を使うときは簡体字、本の背表紙の題字のように写真の気分になじむ現代の東アジア編集美学に整えます。",
+    "traits": [
+      "断ち切りの飽和純色面",
+      "硬い平塗りの幾何シルエット",
+      "縦に切り出す明るい負空間",
+      "地色抜きの細線と微傾単線",
+      "濃い底帯と背表紙風の文字"
+    ],
+    "good": [
+      "輪郭と動きがはっきりした単体：麦わら帽子で本を持つ人、塀から顔を出す猫、枝を挿した陶瓶、スイカを持つ手",
+      "縦の空間関係が自然に出る景色や建築：狭い路地を歩く後ろ姿、青空に対する建物の角、丘の一本木、まっすぐ立つチューリップ",
+      "主色が鮮やかで背景から離れている写真（純色面と濃い対比色のシルエットがくっきり決まります）"
+    ],
+    "poor": [
+      "人や物が密集して、主体の輪郭や動きが読み取れない雑然とした写真",
+      "明暗のグラデーション、写真の質感、細かな機械構造、手描きの筆致を残したい場合（硬い平塗りだけを使います）",
+      "白地や淡い灰色の地、周囲の余白、空き地の飾り、題や注釈に感想を書きたい場合"
+    ]
+  },
+  "ko": {
+    "name": "색면 세로 음형",
+    "tagline": "사진 속 주체를 선명한 순색면 위의 평칠 기하 실루엣으로 줄이고, 밝은 음형을 바닥 띠까지 세로로 가릅니다.",
+    "look": "위쪽은 원래 사진 그대로 실제 촬영된 모습이 남습니다. 아래쪽은 채도 높은 순색면 위의 미니멀한 개념 일러스트로 바뀌어, 사진 속 주체와 움직임을 기하학적인 실루엣으로 추려 내고, 그라데이션 없는 단단한 평칠과 형태와 바탕의 분할, 바탕색이 반전되어 드러나는 가는 선으로 내부 구조를 그리며, 주체의 윤곽이 밝은 음형 공간을 아래 가로 띠까지 세로로 곧장 가르고 바깥에는 살짝 기운 가는 단선만 드물게 더합니다. 색상은 사진에 따라 바뀌되 중간 명도의 고채도 선명한 톤을 유지하고, 주색으로 바탕을 채우고 짙은 대비색으로 형태와 바닥 띠를 눌러 맑고 밝으며 절제되고 따뜻한 인상을 줍니다. 무게중심은 가운데 세로축에 두고, 밝은 영역 좌우에서 잘린 부분 형태와 세로 캡션이 균형을 이루며, 아래쪽 화면을 여백 없이 꽉 채워 빈 면에 장식을 보태지 않고, 위쪽 가운데에는 사진의 구체적인 사물·동작·장소에서 딴 제목을, 바닥 띠 가운데에는 반전 색의 전시 라벨 주석을 감상 없이 놓으며, 글자 언어는 자유이고 중국어를 쓸 때는 간체로 적고 책등 제목처럼 사진 분위기에 맞춰 현대 동아시아 편집 미학으로 정리합니다.",
+    "traits": [
+      "꽉 채운 고채도 순색면",
+      "단단한 평칠 기하 실루엣",
+      "세로로 가른 밝은 음형 공간",
+      "바탕 반전 세선과 기운 단선",
+      "짙은 바닥 띠와 책등형 글자"
+    ],
+    "good": [
+      "윤곽과 움직임이 분명한 하나의 주체: 밀짚모자를 쓰고 책을 든 사람, 담 너머로 고개를 내민 고양이, 가지를 꽂은 도자기 병, 수박을 든 손",
+      "세로 공간 관계가 자연스럽게 드러나는 장면과 건축: 좁은 골목을 걷는 뒷모습, 맑은 하늘 아래 건물 모서리, 언덕 위 외딴 나무, 곧게 선 튤립",
+      "주색이 또렷하고 주체와 배경이 잘 분리된 사진(순색 바탕과 짙은 대비색 실루엣이 선명하게 잡힙니다)"
+    ],
+    "poor": [
+      "사람이나 사물이 뒤엉켜 뚜렷한 실루엣과 움직임이 드러나지 않는 복잡한 사진",
+      "명암 그라데이션, 실제 질감, 세밀한 기계 구조나 손그림 붓질을 남기고 싶은 경우(단단한 평칠만 사용합니다)",
+      "흰색이나 흐린 회색 바탕, 바깥 여백, 빈 면의 장식, 또는 제목과 주석에 감상을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "حقل اللون والشكل السالب",
+    "tagline": "يختزل موضوع الصورة إلى ظلال هندسية مسطحة على حقل لوني مشبع، وينحت فراغاً مضيئاً عمودياً حتى شريط سفلي داكن.",
+    "look": "يبقى النصف العلوي الصورة الأصلية بمظهرها الفوتوغرافي الحقيقي. يتحول النصف السفلي إلى رسم مفهومي مختزل على حقل لوني مشبع موحّد: يُستخلص الموضوع وحركته في ظلال هندسية مرسومة بطلاء مسطح حاد الحواف بلا تدرج، وبنحت متقابل بين الشكل والأرضية مع خطوط رفيعة عكسية بلون الأرضية ترسم البنية الداخلية، فيحفر محيط الموضوع ممراً عمودياً من الفراغ السالب المضيء ينزل مباشرةً حتى شريط سفلي مصمت، ولا يُضاف في الخارج سوى خطوط مفردة رفيعة قليلة مائلة بقدر يسير. تتبدل الألوان تبعاً للصورة مع الحفاظ على درجة متوسطة الإضاءة عالية التشبع والصفاء، حيث يغطي اللون الغالب الأرضية ويصوغ لون داكن متباين غني الأشكال والشريط السفلي، بإحساس صافٍ ومشرق ومتزن ودافئ. يستقر الثقل على محور رأسي وسطي، يتوازن فيه عبر الممر المضيء شكل ثانوي مقصوص مع تعليق عمودي، بامتداد كامل حتى الحواف يملأ النصف السفلي وتبقى مساحاته المفتوحة خالية من الزخرفة، ويُوضع في الأعلى وسطاً عنوان مأخوذ من شيء أو حركة أو مكان محدد في الصورة، وفي الشريط السفلي وسطاً تعليق بلون معكوس كبطاقة معرض بلا خواطر وجدانية، والكتابة بأي لغة، وبالحروف الصينية المبسطة إن استُعملت الصينية، بحروف تشبه عناوين كعب الكتاب تتكيّف مع مزاج الصورة ضمن جمالية تحريرية شرق آسيوية معاصرة.",
+    "traits": [
+      "حقل لوني مشبع ممتد للحواف",
+      "ظلال هندسية بطلاء مسطح حاد",
+      "ممر عمودي من الفراغ السالب المضيء",
+      "خطوط عكسية رفيعة وخطوط مائلة قليلة",
+      "شريط سفلي داكن وحروف كعب كتاب"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط والحركة: شخص بقبعة قش يحمل كتاباً، قطة تطل فوق جدار، مزهرية فخارية بغصن، يد ترفع شريحة بطيخ",
+      "مشاهد أو مبانٍ تفتح امتداداً عمودياً بوضوح: شخص يسير في زقاق ضيق، زاوية مبنى أمام سماء صافية، شجرة وحيدة على تل، زهور توليب قائمة",
+      "صور ذات لون غالب واضح وانفصال نظيف بين العنصر والخلفية، لتبرز الأرضية المشبعة والظل الداكن المتباين"
+    ],
+    "poor": [
+      "صور مزدحمة تتشابك فيها الأجسام والأشخاص فلا يظهر محيط أو حركة واضحة",
+      "طلب الإبقاء على التدرجات أو التظليل أو الملمس الفوتوغرافي أو تفاصيل الآلات أو ضربات الفرشاة، إذ يعتمد الأسلوب على الطلاء المسطح حاد الحواف فقط",
+      "طلب أرضية بيضاء باهتة أو رمادية خافتة، أو هوامش خارجية، أو زخارف في الفراغ، أو خواطر وجدانية في العنوان أو التعليق"
+    ]
+  }
+}
