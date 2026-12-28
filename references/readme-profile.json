@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 482｜Figure-Ground Colour Field: keeps the photo above and turns subject and motion below into geometric silhouettes on a full-bleed saturated colour field. Hard-edge flat fills, positive-negative carving and fine reverse lines in the ground hue cut a bright vertical shaft to a dark lower band, with a few slanting lines outside. Hues follow the photo in a mid-key vivid tone: dominant ground, dark contrasting forms and band, clean and warm. Central-axis balance pairs a cropped form and vertical caption, a centred title naming an object, action or place, and a reverse band label in book-spine type, any language, simplified when Chinese, no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-482 or asks for a figure-ground colour field or East Asian editorial flat illustration from a photo.",
-  "short_description": "色场正负形：把照片主体收成饱和纯色场上的平涂几何剪影，切出浅亮负空间直抵深色底带",
+  "short_description": "纯色底竖白条·正负形切分·地铁灯箱画：把照片主体收成饱和纯色场上的平涂几何剪影，切出浅亮负空间直抵深色底带",
   "zh-CN": {
-    "name": "色场正负形",
+    "name": "纯色底竖白条·正负形切分·地铁灯箱画",
+    "old_name": "色场正负形",
+    "open": "想让日常照变利落？下半张铺满鲜亮纯色，再顺着主体轮廓切出一块浅亮区，一直通到底带。",
+    "points": [
+      {
+        "title": "暗绿小影托起猫爪",
+        "text": "草地橘猫那张，猫爪底下垫着一块深草绿，颜色从草丛暗处借来。平涂色块本来是平的。这块深绿夹在白爪和橘额头间当影子，爪子就浮了出来。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "深蓝泳裤锁住中线",
+        "text": "水下游泳那张，深蓝泳裤横跨在米白竖带上，手脚斜着伸出竖带。这块深蓝横压在中线上，中间就收得紧实。手脚再往对角一拉，四周大块的亮青就显得松快了。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "满屏高饱和平涂，怎么亮着还不散？顺着轮廓垂直切出浅亮区直抵底带，破开大底。再用浓重对比色局部塑形压底，版面就立住了。",
+    "trick_prompt": "高饱和纯色硬边平涂，主体轮廓垂直切出浅亮负空间直抵底带，浓重对比色塑形压底，底色反透细线勾结构，配竖排字与细斜线。",
+    "when": "动作舒展、背景干净的照片：水里游过的人、空中的飞鸟、草地上的猫，或者晴天里的花。",
     "tagline": "把照片主体收成饱和纯色场上的平涂几何剪影，切出浅亮负空间直抵深色底带。",
     "look": "上半留着原照片，真实的摄影风貌还在。下半铺成饱和纯色场上的极简概念插画：照片里的主体与动势被提炼成几何剪影，用硬边无渐变平涂、正负形切分和底色反透细线勾出内部结构，主体轮廓垂直切出浅亮负空间直抵底部横带，外侧只点缀寥寥微倾单线。色相随照片而变，保持中调、高纯度的鲜亮基调，主色铺底、浓重对比色塑形压底，洁净明朗、克制温暖；重心定在中轴对称线上，浅亮区左右以局部形体与竖排图注呼应平衡，满版出血铺满下半画面，空处不添装饰。顶部居中排着取自照片里具体物件、动作或地点的标题，底部横带居中排反色展签注释，不写感悟；文字不限语种，用到中文时全用简体，字像书脊上的字并随照片情绪变化，呈现现代东亚编辑美学。",
     "traits": [
